@@ -2,7 +2,9 @@
 ***
 <div align="center">
 
-<a href="https://github.com/AvoidLib/Avoid/wiki"><b>🏚️ Home</b></a>
+<b>Avoid Framework</b>
 
 </div>
 <hr/>
+
+<a href="https://github.com/AvoidLib/Avoid/wiki">🏚️ Home</a>

@@ -1,0 +1,14 @@
+🪽 **Welcome to the Avoid Framework wiki page.**
+
+Avoid is a fully-featured Minecraft multiversion-compatible wrapper, allowing you to:
+1. 🔗 write code without changing it between versions,
+2. 💉 support multiple modloaders at once,
+3. 📓 make certain things easier with the help of meta-programming.
+
+<!--Avoid is already helping with keeping your code working.
+For more info, see https://github.com/AvoidAddons/  [ here i wanted to talk about the GuiGraphics refactor in 26.1, which by using Avoid, you would have Avoided ;D ]-->
+
+Avoid has lots of API-s, with some also containing meta-programming abilities.
+Here's a table of contents:
+
+1. [Creating your mod]()

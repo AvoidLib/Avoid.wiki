@@ -1,1 +1,4 @@
-1. <a href="https://github.com/AvoidLib/Avoid/wiki">🏚️ Home</a>
+
+***
+<a href="https://github.com/AvoidLib/Avoid/wiki">🏚️ Home</a>
+***

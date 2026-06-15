@@ -8,7 +8,7 @@ Avoid is a fully-featured Minecraft multiversion-compatible wrapper, allowing yo
 <!--Avoid is already helping with keeping your code working.
 For more info, see https://github.com/AvoidAddons/  [ here i wanted to talk about the GuiGraphics refactor in 26.1, which by using Avoid, you would have Avoided ;D ]-->
 
-Avoid has lots of API-s, with some also containing meta-programming abilities.
+Avoid has lots of API-s, with some also containing meta-programming abilities.<br/>
 Here's a table of contents:
 
 1. [Creating your mod](https://github.com/AvoidLib/Avoid/wiki/Creating-your-mod)

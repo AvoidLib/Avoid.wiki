@@ -8,3 +8,5 @@
 <hr/>
 
 <span>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/AvoidLib/Avoid/wiki">1. 🏚️ Home</a></span>
+
+<br/><br/>

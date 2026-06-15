@@ -7,5 +7,6 @@
 </div>
 <hr/>
 
-<span>&nbsp;&nbsp;&nbsp;&nbsp;🏚️ <a href="https://github.com/AvoidLib/Avoid/wiki">1. Home</a></span>
+<span>&nbsp;&nbsp;&nbsp;&nbsp;🏚️ <a href="https://github.com/AvoidLib/Avoid/wiki">1. Home</a></span><br/>
+<span>&nbsp;&nbsp;&nbsp;&nbsp;📽️ <a href="https://github.com/AvoidLib/Avoid/wiki">2. Creating your mod</a></span>
 <br/><br/>

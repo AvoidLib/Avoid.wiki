@@ -3,7 +3,7 @@
 
 <hr/>
 
-**§ Making a block with the Avoid Framework**
+**<u>§ Making a block with the Avoid Framework</u>**
 
 <hr/>
 

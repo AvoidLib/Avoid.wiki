@@ -49,4 +49,4 @@
 
    The top @AutoChar declaration defines the character used for the selector *(in this case, `@c`)*.<br/>
    You can currently only change 1 inherited method of EntitySelector:
-   - getTranslation: returns the translation for the selector name when the use hovers over it
+   - getTranslation: returns the translation for the selector name when the user hovers over it

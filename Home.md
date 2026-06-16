@@ -12,3 +12,4 @@ Avoid has lots of API-s, with some also containing meta-programming abilities.<b
 Here's a table of contents:
 
 1. [Creating your mod](https://github.com/AvoidLib/Avoid/wiki/Creating-your-mod)
+2. [Creating a block](https://github.com/AvoidLib/Avoid/wiki/Creating-a-block)

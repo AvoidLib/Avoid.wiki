@@ -14,3 +14,4 @@ Here's a table of contents:
 1. [Creating your mod](https://github.com/AvoidLib/Avoid/wiki/Creating-your-mod)
 2. [Creating a block](https://github.com/AvoidLib/Avoid/wiki/Creating-a-block)
 3. [Creating an item](https://github.com/AvoidLib/Avoid/wiki/Creating-an-item)
+4. [Creating an entity selector](https://github.com/AvoidLib/Avoid/wiki/Creating-an-entity-selector)

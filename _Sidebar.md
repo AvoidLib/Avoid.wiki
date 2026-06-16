@@ -9,8 +9,9 @@
 
 <span>&nbsp;&nbsp;&nbsp;&nbsp;🏚️ <a href="https://github.com/AvoidLib/Avoid/wiki">1. Home</a></span><br/>
 <span>&nbsp;&nbsp;&nbsp;&nbsp;📽️ <a href="https://github.com/AvoidLib/Avoid/wiki/Creating-your-mod">2. Creating your mod</a></span><br/>
-<span>&nbsp;&nbsp;&nbsp;&nbsp;🧊 <a href="https://github.com/AvoidLib/Avoid/wiki/Creating-a-block">3. Creating a block</a></span><br/>
-<span>&nbsp;&nbsp;&nbsp;&nbsp;✏️ <a href="https://github.com/AvoidLib/Avoid/wiki/Creating-an-item">4. Creating an item</a></span><br/>
-<span>&nbsp;&nbsp;&nbsp;&nbsp;🎯 <a href="https://github.com/AvoidLib/Avoid/wiki/Creating-an-entity-selector">5. Creating an entity selector</a></span><br/>
-<span>&nbsp;&nbsp;&nbsp;&nbsp;🤖 <a href="https://github.com/AvoidLib/Avoid/wiki/Creating-a-command">6. Creating a command</a></span>
+<span>&nbsp;&nbsp;&nbsp;&nbsp;🌄 <a href="https://github.com/AvoidLib/Avoid/wiki/Adding-assets-to-your-mod">3. Adding assets to your mod</a></span><br/>
+<span>&nbsp;&nbsp;&nbsp;&nbsp;🧊 <a href="https://github.com/AvoidLib/Avoid/wiki/Creating-a-block">4. Creating a block</a></span><br/>
+<span>&nbsp;&nbsp;&nbsp;&nbsp;✏️ <a href="https://github.com/AvoidLib/Avoid/wiki/Creating-an-item">5. Creating an item</a></span><br/>
+<span>&nbsp;&nbsp;&nbsp;&nbsp;🎯 <a href="https://github.com/AvoidLib/Avoid/wiki/Creating-an-entity-selector">6. Creating an entity selector</a></span><br/>
+<span>&nbsp;&nbsp;&nbsp;&nbsp;🤖 <a href="https://github.com/AvoidLib/Avoid/wiki/Creating-a-command">7. Creating a command</a></span>
 <br/><br/>

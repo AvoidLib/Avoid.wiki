@@ -1,5 +1,5 @@
 *This guide assumes you've already created and setup an Avoid project.*<br/>
-*This guide uses meta-programming. Another way may either not be implemented or you may need to figure it on your own.*
+*This guide uses meta-programming. Another way may either not be implemented or you may need to figure it out on your own.*
 
 <hr/>
 

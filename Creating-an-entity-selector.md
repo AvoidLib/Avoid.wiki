@@ -3,7 +3,7 @@
 
 <hr/>
 
-**§ Making an entity selector with the Avoid Framework**
+**<u>§ Making an entity selector with the Avoid Framework</u>**
 
 <hr/>
 

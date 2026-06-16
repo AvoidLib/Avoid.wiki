@@ -9,6 +9,6 @@
 
 <span>&nbsp;&nbsp;&nbsp;&nbsp;🏚️ <a href="https://github.com/AvoidLib/Avoid/wiki">1. Home</a></span><br/>
 <span>&nbsp;&nbsp;&nbsp;&nbsp;📽️ <a href="https://github.com/AvoidLib/Avoid/wiki/Creating-your-mod">2. Creating your mod</a></span><br/>
-<span>&nbsp;&nbsp;&nbsp;&nbsp;🧊 <a href="https://github.com/AvoidLib/Avoid/wiki/Creating-a-block">3. Creating a block</a></span>
+<span>&nbsp;&nbsp;&nbsp;&nbsp;🧊 <a href="https://github.com/AvoidLib/Avoid/wiki/Creating-a-block">3. Creating a block</a></span><br/>
 <span>&nbsp;&nbsp;&nbsp;&nbsp;✏️ <a href="https://github.com/AvoidLib/Avoid/wiki/Creating-an-item">4. Creating an item</a></span>
 <br/><br/>

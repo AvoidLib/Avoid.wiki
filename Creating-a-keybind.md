@@ -17,7 +17,7 @@
    import pl.olafcio.avoid.mods.annotation_processor.KeyHandler;
    import pl.olafcio.avoid.net.keyboard.Keyboard;
 
-   public class KHAvoid {
+   public class KeyListener {
        @KeyHandler(Keyboard.B)
        public static void b() {
            System.out.println("B pressed!");

@@ -42,7 +42,7 @@
    - using the `testmod:textures/entity/herobrine.png` skin.<br/>
 
    The entity has the shadow radius of `0`.<br/>
-   It doesn't have any additional rendering (default rendering is automatically called before the custom rendering for entities).
+   It doesn't have any additional rendering (default rendering is automatically called before the custom rendering).
 
 3. Add any additional layers;<br/>
    It's possible to add content to another layers, by:

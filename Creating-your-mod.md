@@ -30,6 +30,7 @@ Here's how you can make a mod with it:
        testImplementation("org.junit.jupiter:junit-jupiter")
        testRuntimeOnly("org.junit.platform:junit-platform-launcher")
        implementation(fileTree(rootProject.file("libs")))
+       compileOnly("org.joml:joml:1.10.8")
    }
    ```
 

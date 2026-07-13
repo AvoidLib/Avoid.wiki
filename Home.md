@@ -17,3 +17,5 @@ Here's a table of contents:
 4. [Creating an item](https://github.com/AvoidLib/Avoid/wiki/Creating-an-item)
 5. [Creating an entity selector](https://github.com/AvoidLib/Avoid/wiki/Creating-an-entity-selector)
 6. [Creating a command](https://github.com/AvoidLib/Avoid/wiki/Creating-a-command)
+7. [Creating a keybind](https://github.com/AvoidLib/Avoid/wiki/Creating-a-keybind)
+8. [Creating an entity](https://github.com/AvoidLib/Avoid/wiki/Creating-an-entity)

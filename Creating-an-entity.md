@@ -49,7 +49,7 @@
    The API uses underscore (_)-prefixed annotations to describe most of default behaviour.
 
 4. Create a state class;<br/>
-   More info [here](https://github.com/AvoidLib/Avoid/wiki).
+   More info [here](https://github.com/AvoidLib/Avoid/wiki/Creating-a-entity-state-class).
 
 5. Create a model;<br/>
    More info [here](https://github.com/AvoidLib/Avoid/wiki).

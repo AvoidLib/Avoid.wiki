@@ -48,3 +48,24 @@
    It's possible to add content to another layers, by:
    - adding existing content *(e.g. `addCustomHead()`)*, or
    - adding new content with modelparts *(`baker.bakeLayer(/layer/, /element/)`)*.
+
+4. Register the renderer;<br/>
+   Go to your mod's main class, and override the `onLoad` method if you didn't yet.<br/>
+   Then, paste this into it:
+
+   ```java
+   EntityRenderers.registerLiving(
+       EntityType.of("testmod:herobrine"),
+       HerobrineEntityRenderer::new,
+       HerobrineEntityState::new
+   );
+   ```
+
+   Of course, you need to replace these values.<br/>
+   Replace:
+   - the entity type ID (`testmod:herobrine`),
+   - the entity renderer class ref,
+   - the entity state class ref.
+
+   If you don't know what that ID is, it's pretty simple to guess.<br/>
+   Just look at your mod `avoid.mod.json` file, take the mod ID, and then add the snake-cased class name of your entity excluding the `Entity` word to it after a colon.

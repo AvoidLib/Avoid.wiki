@@ -48,5 +48,11 @@
 3. Customize it as you wish;<br/>
    The API uses underscore (_)-prefixed annotations to describe most of default behaviour.
 
-4. Create a model;<br/>
+4. Create a state class;<br/>
+   More info [here](https://github.com/AvoidLib/Avoid/wiki).
+
+5. Create a model;<br/>
+   More info [here](https://github.com/AvoidLib/Avoid/wiki).
+
+6. Create a renderer;<br/>
    More info [here](https://github.com/AvoidLib/Avoid/wiki).

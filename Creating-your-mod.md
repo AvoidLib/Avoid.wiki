@@ -14,7 +14,7 @@ Here's how you can make a mod with it:
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;with the version `9.5.0`.
 
 2. Download the newest Avoid jar for your desired Minecraft version.<br/>
-   You can do this on [Avoid's Modrinth page](https://modrinth.com/mod/avoid/versions).
+   You can do this on [Avoid's Modrinth page](https://modrinth.com/mod/avoid/versions#download).
 
 3. Drag the newest Avoid jar onto a new directory called `libs` in your IDE into your project root.<br/>
    After moving it there, right-click on it and select `Add As Library...` (Project Library, OK).

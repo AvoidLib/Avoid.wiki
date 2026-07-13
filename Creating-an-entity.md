@@ -52,7 +52,7 @@
    More info [here](https://github.com/AvoidLib/Avoid/wiki/Creating-a-entity-state-class).
 
 5. Create a model;<br/>
-   More info [here](https://github.com/AvoidLib/Avoid/wiki).
+   More info [here](https://github.com/AvoidLib/Avoid/wiki/Creating-a-entity-model).
 
 6. Create a renderer;<br/>
-   More info [here](https://github.com/AvoidLib/Avoid/wiki).
+   More info [here](https://github.com/AvoidLib/Avoid/wiki/Creating-a-entity-renderer).

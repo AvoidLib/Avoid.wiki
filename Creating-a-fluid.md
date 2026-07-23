@@ -5,7 +5,7 @@
 
 **<u>§ Making a fluid with the Avoid Framework</u>**
 
-**<b>Fluids are not released in a Modrinth version yet!</b>**
+# **<b>Fluids are not released in a Modrinth version yet!</b>**
 
 <hr/>
 

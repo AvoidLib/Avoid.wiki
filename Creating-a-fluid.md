@@ -5,6 +5,8 @@
 
 **<u>§ Making a fluid with the Avoid Framework</u>**
 
+**<b>Fluids are not released in a Modrinth version yet!</b>**
+
 <hr/>
 
 1. Create a java class;<br/>

@@ -31,11 +31,19 @@
    @AutoID
 
    @_layer(ChunkLayer.SOLID)
+   @_gravity
+   @_swimmable
+   @_unbreatheable
 
    public class OilFluid extends Fluid {
        @Override
        public Item getBucket() {
            return Item.of("lava_bucket"); // replace this with a new bucket item for your fluid!
+       }
+
+       @Override
+       public Identification getBlockType() {
+           return Identification.of("testmod:oil"); // replace this with [your mod ID]:[your fluid ID]
        }
 
        @Override
@@ -61,8 +69,27 @@
    (If you're using the SOLID layer, you don't have to specify the `@_layer` declaration.)
 
 4. Customize it as you wish;<br/>
-   You can change the fluid's tick methods and more in the class contents itself [by overriding inherited Fluid methods].
+   You can change the fluid's tick methods and more in the class contents itself [by overriding inherited Fluid methods].<br/>
+   Other than the @_layer property, you can also tinker with all of those:
+   - `@_gravity`: enables gravity for the fluid.
+   - `@_swimmable`: enables swimming for entities inside the fluid.
+   - `@_unbreatheable`: enables air mechanics for the fluid.
+   - ```java
+     @_model(
+        flowing = @ID(namespace = "minecraft", path = "lava_flow"),
+        still = @ID(namespace = "minecraft", path = "lava_still")
+     )
+     ```
+     : changes the model of the fluid.
 
 5. [Create a block.](https://github.com/AvoidLib/Avoid/wiki/Creating-a-block)<br/>
    Then, mark it as `@_liquid(fluid = YourFluid.class)`.<br/>
    You probably also want to mark it as `@_noCollision` and `@_replaceable` (don't you?).
+
+6. [Create a fog.](https://github.com/AvoidLib/Avoid/wiki/Creating-a-fog)<br/>
+   A fog is the blur around you, that appears when:
+   - going into caves,
+   - going into a fluid (e.g. water), and
+   - when you have the blindness effect.
+   There may be more cases when a fog appears, of course.<br/>
+   You cannot assign the water's fog just with an annotation, because the fog itself decides about when to appear - it's not invoked by someone else.

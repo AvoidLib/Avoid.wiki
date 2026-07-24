@@ -39,7 +39,7 @@
        public boolean shouldApply(Identification fogType, Entity entity) {
            return fogType.is("testmod", "oil"); // replace this to contain the appropriate values for your fluid.
                                                 // if you don't want this fog to be a for a fluid, you can also inspect the entity;
-                                                //    or you can check for a non-fluid fogType (e.g. a minecraft one, or a neoforge one from a mod that adds some. although having dependencies that don't use the avoid framework is a mid idea, if you need it, do it)
+                                                //    or you can check for a non-fluid fogType (e.g. a minecraft one, or a neoforge one from a mod that adds some. although having dependencies that don't use the avoid framework is a mid idea, if you need to do it, do it)
        }
 
        @Override

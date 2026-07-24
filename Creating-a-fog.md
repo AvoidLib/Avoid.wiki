@@ -5,8 +5,6 @@
 
 **<u>§ Making a fog with the Avoid Framework</u>**
 
-# **<b>Fogs are not released in a Modrinth version yet!</b>**
-
 <hr/>
 
 1. Create a java class;<br/>

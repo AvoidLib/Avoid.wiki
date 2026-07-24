@@ -20,3 +20,4 @@ Here's a table of contents:
 7. [Creating a command](https://github.com/AvoidLib/Avoid/wiki/Creating-a-command)
 8. [Creating a keybind](https://github.com/AvoidLib/Avoid/wiki/Creating-a-keybind)
 9. [Creating an entity](https://github.com/AvoidLib/Avoid/wiki/Creating-an-entity)
+10. [Creating a fog](https://github.com/AvoidLib/Avoid/wiki/Creating-a-fog)

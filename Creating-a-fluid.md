@@ -91,5 +91,6 @@
    - going into caves,
    - going into a fluid (e.g. water), and
    - when you have the blindness effect.
+
    There may be more cases when a fog appears, of course.<br/>
    You cannot assign the water's fog just with an annotation, because the fog itself decides about when to appear - it's not invoked by someone else.

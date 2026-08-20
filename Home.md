@@ -22,3 +22,4 @@ Here's a table of contents:
 9. [Creating an entity](https://github.com/AvoidLib/Avoid/wiki/Creating-an-entity)
 10. [Creating a fog](https://github.com/AvoidLib/Avoid/wiki/Creating-a-fog)
 11. [Creating an item component](https://github.com/AvoidLib/Avoid/wiki/Creating-an-item-component)
+12. [Creating an effect](https://github.com/AvoidLib/Avoid/wiki/Creating-an-effect)

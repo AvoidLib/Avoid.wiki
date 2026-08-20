@@ -30,7 +30,7 @@
            input.getExecutor().sendMessage(Components.literal("§7[LovePlugin]§c Usage: §n/love <player>"));
        }
 
-       @Syntax("/echo <player>")
+       @Syntax("/love <player>")
        public static void forPlayer(Usage input) {
            var plr = input.getArgument("player", Player.class);
 

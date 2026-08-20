@@ -17,5 +17,6 @@
 <span>&nbsp;&nbsp;&nbsp;&nbsp;🤖 <a href="https://github.com/AvoidLib/Avoid/wiki/Creating-a-command">8. Creating a command</a></span><br/>
 <span>&nbsp;&nbsp;&nbsp;&nbsp;⌨️ <a href="https://github.com/AvoidLib/Avoid/wiki/Creating-a-keybind">9. Creating a keybind</a></span><br/>
 <span>&nbsp;&nbsp;&nbsp;&nbsp;🐺 <a href="https://github.com/AvoidLib/Avoid/wiki/Creating-an-entity">10. Creating an entity</a></span><br/>
-<span>&nbsp;&nbsp;&nbsp;&nbsp;🌫️ <a href="https://github.com/AvoidLib/Avoid/wiki/Creating-a-fog">11. Creating a fog</a></span>
+<span>&nbsp;&nbsp;&nbsp;&nbsp;🌫️ <a href="https://github.com/AvoidLib/Avoid/wiki/Creating-a-fog">11. Creating a fog</a></span><br/>
+<span>&nbsp;&nbsp;&nbsp;&nbsp;🔩 <a href="https://github.com/AvoidLib/Avoid/wiki/Creating-an-item-component">12. Creating an item component</a></span>
 <br/><br/>

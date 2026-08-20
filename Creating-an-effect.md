@@ -1,7 +1,7 @@
 *This guide assumes you've already created and setup an Avoid project.*<br/>
 *This guide uses meta-programming. Another way may either not be implemented or you may need to figure it out on your own.*
 
-# **NOTE:** The effect API is heavy beta. It is not recommended to use yet.
+# **NOTE:** The effect API is in heavy beta. It is not recommended to use yet.
 
 <hr/>
 

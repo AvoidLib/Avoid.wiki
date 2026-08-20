@@ -35,4 +35,5 @@
 
 3. Customize it as you wish;<br/>
    I would say the API is quite easy once it clicks, as all item properties are done with these little underscore (_)-prefixed annotations.<br/>
-   Currently, there's no inherited methods you can override to change the working effect.
+   Currently, there's only one inherited method you can override:
+   - `public ItemStack newStack(ItemStack stack)`: a method that is invoked for every new itemstack of the item.

@@ -13,6 +13,10 @@ Here's how you can make a mod with it:
 
 <img width="641" height="89" alt="image" src="https://github.com/user-attachments/assets/5587486c-6265-4e0d-9689-c5ae1862e68c" />
 
+2. Then, select `Create a new repository`.
+
+<img width="259" height="127" alt="image" src="https://github.com/user-attachments/assets/a3f6fa00-293e-4b96-a53c-d07521d03581" />
+
 <hr/>
 
 <b><u>2. Opening your project</u></b>

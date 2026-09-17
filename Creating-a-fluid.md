@@ -92,3 +92,5 @@
 
    There may be more cases when a fog appears, of course.<br/>
    You cannot assign the water's fog just with an annotation, because the fog itself decides about when to appear - it's not invoked by someone else.
+
+   Making a fog is *technically* optional, however it is very recommended to do so.

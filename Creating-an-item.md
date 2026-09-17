@@ -60,6 +60,9 @@
      }
      ```
 
+     There are ways to customize this, e.g. to make multiple layers of an item.<br/>
+     Take a look at Minecraft's assets (inside the Minecraft JAR) - they can be a good reference.
+
      <hr/>
 
    - as the `textures/item/{yourItemID}.json` file, paste your item texture.

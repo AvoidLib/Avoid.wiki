@@ -48,13 +48,13 @@
    In your project `src/main/resources`, create the folder `assets/{yourModID}`.<br/>
    In that folder, create the following structure:
    > ↳ blockstates<br/>
-   > &emsp;↳ {yourBlockID}.json<br/>
+   > &emsp;↳ `{yourBlockID}`.json<br/>
    > ↳ models<br/>
    > &emsp;↳ block<br>
-   > &emsp;&emsp;↳ {yourBlockID}.json<br>
+   > &emsp;&emsp;↳ `{yourBlockID}`.json<br>
    > ↳ textures<br/>
    > &emsp;↳ block<br/>
-   > &emsp;&emsp;↳ {yourBlockID}.png
+   > &emsp;&emsp;↳ `{yourBlockID}`.png
    ###### (Replace `{yourModID}` with your mod ID, e.g. `testmod`.<br/>&nbsp;Replace `{yourBlockID}` with your block name ID-ified, e.g. `black_button`.)
 
    Now:

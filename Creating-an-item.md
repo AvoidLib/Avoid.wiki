@@ -62,4 +62,4 @@
 
      <hr/>
 
-   - as the `textures/item/{yourItemID}.json` file, paste your ietm texture.
+   - as the `textures/item/{yourItemID}.json` file, paste your item texture.

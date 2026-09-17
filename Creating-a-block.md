@@ -72,6 +72,8 @@
      There are ways to customize this, e.g. to make a button.<br/>
      Take a look at Minecraft's assets (inside the Minecraft JAR) - they can be a good reference.
 
+     <hr/>
+
    - in the `models/block/{yourBlockID}.json` file, paste the following content:
      ```json
      {
@@ -81,5 +83,7 @@
        }
      }
      ```
+
+     <hr/>
 
    - as the `textures/block/{yourBlockID}.json` file, paste your block texture.

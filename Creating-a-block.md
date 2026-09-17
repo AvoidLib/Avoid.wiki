@@ -69,8 +69,8 @@
      }
      ```
 
-     There are ways to customize this, e.g. to make a button.<br/>
-     Take a look at Minecraft's assets (inside the Minecraft JAR) - they can be a good reference.
+     There are ways to change block models based on their properties.<br/>
+     However, I don't think Avoid supports them - wouldn't recommend trying for now.
 
      <hr/>
 
@@ -83,6 +83,9 @@
        }
      }
      ```
+
+     There are ways to customize this, e.g. to make a button.<br/>
+     Take a look at Minecraft's assets (inside the Minecraft JAR) - they can be a good reference.
 
      <hr/>
 

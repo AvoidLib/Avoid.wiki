@@ -43,10 +43,10 @@
    In that folder, create the following structure:
    > ↳ models<br/>
    > &emsp;↳ item<br>
-   > &emsp;&emsp;↳ {yourItemID}.json<br>
+   > &emsp;&emsp;↳ `{yourItemID}`.json<br>
    > ↳ textures<br/>
    > &emsp;↳ item<br/>
-   > &emsp;&emsp;↳ {yourItemID}.png
+   > &emsp;&emsp;↳ `{yourItemID}`.png
    ###### (Replace `{yourModID}` with your mod ID, e.g. `testmod`.<br/>&nbsp;Replace `{yourItemID}` with your item name ID-ified, e.g. `magic_wand`.)
 
    Now:

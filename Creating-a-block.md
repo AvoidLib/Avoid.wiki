@@ -43,3 +43,43 @@
 3. Customize it as you wish;<br/>
    I would say the API is quite easy once it clicks, as all block properties are done with these little underscore (_)-prefixed annotations.<br/>
    You can change the block's map color, tick methods (and maybe more at the time you're reading this) in the class contents itself [by overriding inherited Block methods].
+
+4. Add assets;<br/>
+   In your project `src/main/resources`, create the folder `assets/{yourModID}`.<br/>
+   In that folder, create the following structure:
+   > ↳ blockstates<br/>
+   > &emsp;↳ {yourBlockID}.json<br/>
+   > ↳ models<br/>
+   > &emsp;↳ block<br>
+   > &emsp;&emsp;↳ {yourBlockID}.json<br>
+   > ↳ textures<br/>
+   > &emsp;↳ block<br/>
+   > &emsp;&emsp;↳ {yourBlockID}.png
+   ###### (Replace `{yourModID}` with your mod ID, e.g. `testmod`.<br/>&nbsp;Replace `{yourBlockID}` with your block name ID-ified, e.g. `black_button`.)
+
+   Now:
+   - in the `blockstates/{yourBlockID}.json` file, paste the following content:
+     ```json
+     {
+       "variants": {
+         "": {
+           "model": "{yourModID}:block/{yourBlockID}"
+         }
+       }
+     }
+     ```
+
+     There are ways to customize this, e.g. to make a button.<br/>
+     Take a look at Minecraft's assets (inside the Minecraft JAR) - they can be a good reference.
+
+   - in the `models/block/{yourBlockID}.json` file, paste the following content:
+     ```json
+     {
+       "parent": "minecraft:block/cube_all",
+       "textures": {
+         "texture": "{yourModID}:block/{yourBlockID}"
+       }
+     }
+     ```
+
+   - as the `textures/block/{yourBlockID}.json` file, paste your block texture.

@@ -35,5 +35,31 @@
 
 3. Customize it as you wish;<br/>
    I would say the API is quite easy once it clicks, as all item properties are done with these little underscore (_)-prefixed annotations.<br/>
-   Currently, there's only one inherited method you can override:
+   Currently, there's only one inherited method you can override (at the time of writing):
    - `public ItemStack newStack(ItemStack stack)`: a method that is invoked for every new itemstack of the item.
+
+4. Add assets;<br/>
+   In your project `src/main/resources`, create the folder `assets/{yourModID}`.<br/>
+   In that folder, create the following structure:
+   > ↳ models<br/>
+   > &emsp;↳ item<br>
+   > &emsp;&emsp;↳ {yourItemID}.json<br>
+   > ↳ textures<br/>
+   > &emsp;↳ item<br/>
+   > &emsp;&emsp;↳ {yourItemID}.png
+   ###### (Replace `{yourModID}` with your mod ID, e.g. `testmod`.<br/>&nbsp;Replace `{yourItemID}` with your item name ID-ified, e.g. `magic_wand`.)
+
+   Now:
+   - in the `models/item/{yourItemID}.json` file, paste the following content:
+     ```json
+     {
+       "parent": "minecraft:item/generated",
+       "textures": {
+         "layer0": "{yourModID}:item/{yourItemID}"
+       }
+     }
+     ```
+
+     <hr/>
+
+   - as the `textures/item/{yourItemID}.json` file, paste your ietm texture.

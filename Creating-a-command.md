@@ -34,7 +34,7 @@
        public static void forPlayer(Usage input) {
            var plr = input.getArgument("player", Player.class);
 
-           input.getExecutor().sendMessage(Components.literal("§7[LovePlugin]§c You love " + plr + "!"));
+           input.getExecutor().sendMessage(Components.literal("§7[LovePlugin]§c You love " + plr.getName() + "!"));
            plr.sendMessage(Components.literal("§7[LovePlugin]§c " + input.getExecutor().getName() + " loves you!"));
        }
    }

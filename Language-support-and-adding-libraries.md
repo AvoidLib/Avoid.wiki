@@ -15,10 +15,11 @@
    ]
    ```
 
-   It should look like this:<br/>
+   It should look like this:<br/><br/>
    <img width="439" height="356" alt="image" src="https://github.com/user-attachments/assets/6bcdbb60-383c-49b4-a4b9-e14069893051" />
 
-   Of course you can change groovy to any other maven library, e.g. Kotlin, Apache Commons, etc.
+   Of course you can change groovy to any other maven library, e.g. Kotlin, Apache Commons, etc.<br>
+   Please note that **this only works for packages in the maven repository!** For other cases, use shadowing or library mods/plugins/addons.
 
 <hr/>
 

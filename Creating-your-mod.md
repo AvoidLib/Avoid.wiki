@@ -11,13 +11,13 @@ Here's how you can make a mod with it:
 
 1. Open the [Avoid Mod Template](https://github.com/AvoidLib/Avoid-Mod-Template) in a new tab, and click `Use Template`.
 
-<img width="641" height="89" alt="image" src="https://github.com/user-attachments/assets/5587486c-6265-4e0d-9689-c5ae1862e68c" />
+    <img width="641" height="89" alt="image" src="https://github.com/user-attachments/assets/5587486c-6265-4e0d-9689-c5ae1862e68c" />
 
 2. Then, select `Create a new repository`.
 
-<img width="259" height="127" alt="image" src="https://github.com/user-attachments/assets/a3f6fa00-293e-4b96-a53c-d07521d03581" />
+   <img width="259" height="127" alt="image" src="https://github.com/user-attachments/assets/a3f6fa00-293e-4b96-a53c-d07521d03581" />
 
-(select `Clone all branches`!)
+    (select `Clone all branches`!)
 
 <hr/>
 

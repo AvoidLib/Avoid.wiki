@@ -3,7 +3,7 @@
 
 <hr/>
 
-**<u>§ Making an item with the Avoid Framework</u>**
+**<u>§ Adding item assets with the Avoid Framework</u>**
 
 <hr/>
 

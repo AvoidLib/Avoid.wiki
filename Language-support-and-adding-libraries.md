@@ -28,4 +28,6 @@
 <hr/>
 
 1. Groovy: `org.apache.groovy:groovy:5.0.6`
-2. Kotlin: `org.jetbrains.kotlin:kotlin-stdlib:2.4.20`  and  `org.jetbrains.kotlin:kotlin-reflect:2.4.20`
+2. Kotlin:
+   - `org.jetbrains.kotlin:kotlin-stdlib:2.4.20`
+   - `org.jetbrains.kotlin:kotlin-reflect:2.4.20`

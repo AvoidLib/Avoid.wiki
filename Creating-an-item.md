@@ -46,7 +46,9 @@
    > &emsp;&emsp;↳ `{yourItemID}`.json<br>
    > ↳ textures<br/>
    > &emsp;↳ item<br/>
-   > &emsp;&emsp;↳ `{yourItemID}`.png
+   > &emsp;&emsp;↳ `{yourItemID}`.png<br/>
+   > ↳ items<br/>
+   > &emsp;↳ `{yourItemID}`.json
    ###### (Replace `{yourModID}` with your mod ID, e.g. `testmod`.<br/>&nbsp;Replace `{yourItemID}` with your item name ID-ified, e.g. `magic_wand`.)
 
    Now:
@@ -62,6 +64,20 @@
 
      There are ways to customize this, e.g. to make multiple layers of an item.<br/>
      Take a look at Minecraft's assets (inside the Minecraft JAR) - they can be a good reference.
+
+     <hr/>
+
+   - in the `items/{yourItemID}.json` file, paste the following content:
+     ```json
+     {
+       "model": {
+         "type": "minecraft:model",
+         "model": "minecraft:item/{yourItemID}"
+       }
+     }
+     ```
+
+     **Note:** If you are creating a block item, set the model to `minecraft:block/{yourBlockID}` instead.
 
      <hr/>
 

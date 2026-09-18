@@ -17,6 +17,8 @@ Here's how you can make a mod with it:
 
 <img width="259" height="127" alt="image" src="https://github.com/user-attachments/assets/a3f6fa00-293e-4b96-a53c-d07521d03581" />
 
+(select `Clone all branches`!)
+
 <hr/>
 
 <b><u>2. Opening your project</u></b>

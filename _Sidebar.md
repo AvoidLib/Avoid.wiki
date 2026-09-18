@@ -19,5 +19,6 @@
 <span>&nbsp;&nbsp;&nbsp;&nbsp;🐺 <a href="https://github.com/AvoidLib/Avoid/wiki/Creating-an-entity">10. Creating an entity</a></span><br/>
 <span>&nbsp;&nbsp;&nbsp;&nbsp;🌫️ <a href="https://github.com/AvoidLib/Avoid/wiki/Creating-a-fog">11. Creating a fog</a></span><br/>
 <span>&nbsp;&nbsp;&nbsp;&nbsp;🔩 <a href="https://github.com/AvoidLib/Avoid/wiki/Creating-an-item-component">12. Creating an item component</a></span><br/>
-<span>&nbsp;&nbsp;&nbsp;&nbsp;🔮 <a href="https://github.com/AvoidLib/Avoid/wiki/Creating-an-effect">13. Creating an effect</a></span>
+<span>&nbsp;&nbsp;&nbsp;&nbsp;🔮 <a href="https://github.com/AvoidLib/Avoid/wiki/Creating-an-effect">13. Creating an effect</a></span><br/>
+<span>&nbsp;&nbsp;&nbsp;&nbsp;📚 <a href="https://github.com/AvoidLib/Avoid/wiki/Language-support-and-adding-libraries">14. Language support & adding libraries</a></span>
 <br/><br/>

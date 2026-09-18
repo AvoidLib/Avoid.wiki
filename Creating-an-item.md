@@ -39,46 +39,5 @@
    - `public ItemStack newStack(ItemStack stack)`: a method that is invoked for every new itemstack of the item.
 
 4. Add assets;<br/>
-   In your project `src/main/resources`, create the folder `assets/{yourModID}`.<br/>
-   In that folder, create the following structure:
-   > ↳ models<br/>
-   > &emsp;↳ item<br>
-   > &emsp;&emsp;↳ `{yourItemID}`.json<br>
-   > ↳ textures<br/>
-   > &emsp;↳ item<br/>
-   > &emsp;&emsp;↳ `{yourItemID}`.png<br/>
-   > ↳ items<br/>
-   > &emsp;↳ `{yourItemID}`.json
-   ###### (Replace `{yourModID}` with your mod ID, e.g. `testmod`.<br/>&nbsp;Replace `{yourItemID}` with your item name ID-ified, e.g. `magic_wand`.)
-
-   Now:
-   - in the `models/item/{yourItemID}.json` file, paste the following content:
-     ```json
-     {
-       "parent": "minecraft:item/generated",
-       "textures": {
-         "layer0": "{yourModID}:item/{yourItemID}"
-       }
-     }
-     ```
-
-     There are ways to customize this, e.g. to make multiple layers of an item.<br/>
-     Take a look at Minecraft's assets (inside the Minecraft JAR) - they can be a good reference.
-
-     <hr/>
-
-   - in the `items/{yourItemID}.json` file, paste the following content:
-     ```json
-     {
-       "model": {
-         "type": "minecraft:model",
-         "model": "minecraft:item/{yourItemID}"
-       }
-     }
-     ```
-
-     **Note:** If you are creating a block item, set the model to `minecraft:block/{yourBlockID}` instead.
-
-     <hr/>
-
-   - as the `textures/item/{yourItemID}.json` file, paste your item texture.
+   - If you are making a block item: https://github.com/AvoidLib/Avoid/wiki/Adding-block-item-assets
+   - If you are making a regular item: https://github.com/AvoidLib/Avoid/wiki/Adding-item-assets

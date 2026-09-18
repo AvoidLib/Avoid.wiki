@@ -47,4 +47,4 @@
 
      <hr/>
 
-   - as the `textures/item/{yourItemID}.json` file, paste your item texture.
+   - as the `textures/item/{yourItemID}.png` file, paste your item texture.

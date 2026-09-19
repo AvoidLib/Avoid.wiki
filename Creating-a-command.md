@@ -44,4 +44,5 @@
 
 3. Customize it as you wish;<br/>
    To define a syntax, you can make another method marked with @Syntax.<br/>
+   To override tabcompletions, you can make another method marked with @Tabcomplete. Do note that this is beta though, and you will experience issues.<br/>
    To handle any syntax, use @Unknown. @Syntax methods have priority over it.

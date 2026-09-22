@@ -20,8 +20,8 @@
 <span>&nbsp;&nbsp;&nbsp;&nbsp;🌫️ <a href="https://github.com/AvoidLib/Avoid/wiki/Creating-a-fog">11. Creating a fog</a></span><br/>
 <span>&nbsp;&nbsp;&nbsp;&nbsp;🔩 <a href="https://github.com/AvoidLib/Avoid/wiki/Creating-an-item-component">12. Creating an item component</a></span><br/>
 <span>&nbsp;&nbsp;&nbsp;&nbsp;🔮 <a href="https://github.com/AvoidLib/Avoid/wiki/Creating-an-effect">13. Creating an effect</a></span><br/>
-<span>&nbsp;&nbsp;&nbsp;&nbsp;📚 <a href="https://github.com/AvoidLib/Avoid/wiki/Language-support-and-adding-libraries">14. Language support & adding libraries</a></span><br/>
-<br/>
+<span>&nbsp;&nbsp;&nbsp;&nbsp;📚 <a href="https://github.com/AvoidLib/Avoid/wiki/Language-support-and-adding-libraries">14. Language support & adding libraries</a></span>
+<br/><br/>
 
 
 ***
@@ -33,3 +33,4 @@
 <hr/>
 
 <span>&nbsp;&nbsp;&nbsp;&nbsp;🧳 <a href="https://github.com/AvoidLib/Avoid/wiki/%5Bv1.25-%E2%80%90--v1.26%5D-Migration-Guide">v1.25 -> v1.26</a></span>
+<br/><br/>

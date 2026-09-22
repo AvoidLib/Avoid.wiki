@@ -17,7 +17,7 @@
    import pl.olafcio.avoid.mods.annotation_processor.AutoID;
    import pl.olafcio.avoid.mods.annotation_processor.AutoItem;
    import pl.olafcio.avoid.net.item.component.values.Rarity;
-   import pl.olafcio.avoid.net.item.custom.Item;
+   import pl.olafcio.avoid.net.item.Item;
    import pl.olafcio.avoid.net.item.properties.*;
 
    @AutoItem

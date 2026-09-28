@@ -12,7 +12,7 @@ Most likely Minecraft will receive a hundred more incompatible changes in the ne
 
 <hr/>
 
-But what about Avoid? Well, the answer is: **I'm not sure**.<br/>
+But what about Avoid? Well, the answer is: **high chance it is**.<br/>
 Okay, well sorry for disappointing you. But it's not as bad as you think - let me explain.
 
 1. Stable elements should use the annotation `@NeverRemoval`.<br/>

@@ -32,9 +32,8 @@ Here are the rules:
 5. Internal elements should use the annotation `@ApiStatus.Internal`.<br/>
    This means there's a high chance they might stop being available or get completely refactored, at any time.
 
-Unfortunately however I don't always keep the promise. I do my best to not disappoint you, but sometimes that stupid `@NeverRemoval` element preventing further progress just has to be wiped out of existence.
+<hr/>
+
+Unfortunately sometimes I don't keep the `@NeverRemoval` promise. This happens mostly because an element that was supposed to stay may accidentally be referring to Avoid's or net.minecraft internals.
 
 Unannotated elements are a middle-ground between `@Discouraged` and `@ApiStatus.Experimental`.
-
-Don't hesitate to use cool-looking APIs, though.<br/>
-If an API looks good and you don't see any implementation/concept errors, then you're most likely fine.

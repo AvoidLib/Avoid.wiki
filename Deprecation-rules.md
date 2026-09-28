@@ -21,7 +21,8 @@ Here are the rules:
    Type presence doesn't always indicate all-member presence.
 
 2. Alpha elements should use the annotation `@Discouraged`.<br/>
-   This means they're not yet fully established; incompatible changes may emerge.
+   This means they're not yet fully established; incompatible changes may emerge.<br/>
+   They should not be used on production.
 
 3. Incubating elements should use the annotation `@ApiStatus.Experimental`.<br/>
    This means they will probably stay, but they're still in development.

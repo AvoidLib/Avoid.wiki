@@ -28,4 +28,4 @@ Well then, with those excellent rules, why worry?<br/>
 Unfortunately I don't always keep the promise. I do my best to not disappoint you, but sometimes that stupid `@NeverRemoval` element preventing further progress just has to be wiped out of existence.
 
 Don't hesitate to use cool-looking APIs, though.<br/>
-If an API looks good and you don't see any implementation or concept errors/mistakes, then you're most likely fine.
+If an API looks good and you don't see any implementation/concept errors, then you're most likely fine.

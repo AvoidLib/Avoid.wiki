@@ -20,10 +20,10 @@ Here are the rules:
 1. Stable elements should use the annotation `@NeverRemoval`.<br/>
    Type presence doesn't always indicate all-member presence.
 
-2. Incubating elements should use the annotation `@Discouraged`.<br/>
+2. Alpha elements should use the annotation `@Discouraged`.<br/>
    This means they're not yet fully established; incompatible changes may emerge.
 
-3. Alpha elements should use the annotation `@ApiStatus.Experimental`.<br/>
+3. Incubating elements should use the annotation `@ApiStatus.Experimental`.<br/>
    This means they will probably stay, but they're still in development.
 
 4. Deprecated elements should use the annotation `@Deprecated`.<br/>

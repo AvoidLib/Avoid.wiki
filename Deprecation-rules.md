@@ -13,7 +13,7 @@ Most likely Minecraft will receive a hundred more incompatible changes in the ne
 <hr/>
 
 But what about Avoid? Well, the answer is: **high chance it is**.<br/>
-The rules are quite good, but there are things to watch out for;->
+The rules are quite good, but there are things to watch out for;-->
 
 Here are the rules:
 

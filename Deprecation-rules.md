@@ -23,10 +23,15 @@ Here are the rules:
 2. Incubating elements should use the annotation `@Discouraged`.<br/>
    This means they're not yet fully established; incompatible changes may emerge.
 
-3. Deprecated elements should use the annotation `@Deprecated`.<br/>
+3. Alpha elements should use the annotation `@ApiStatus.Experimental`.<br/>
+   This means they will probably stay, but they're still in development.
+
+4. Deprecated elements should use the annotation `@Deprecated`.<br/>
    This means they shouldn't be used anymore.
 
 Unfortunately however I don't always keep the promise. I do my best to not disappoint you, but sometimes that stupid `@NeverRemoval` element preventing further progress just has to be wiped out of existence.
+
+Unannotated elements are a middle-ground between `@Discouraged` and `@ApiStatus.Experimental`.
 
 Don't hesitate to use cool-looking APIs, though.<br/>
 If an API looks good and you don't see any implementation/concept errors, then you're most likely fine.

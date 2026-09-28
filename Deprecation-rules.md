@@ -39,7 +39,7 @@ Unfortunately sometimes I don't keep the `@NeverRemoval` promise. This happens m
 Unannotated elements are a middle-ground between `@Discouraged` and `@ApiStatus.Experimental`.
 
 Here's how I would order the elements usability:
-### $\text{@NeverRemoval} < \text{unannotated} <$<br/>$\text{@ApiStatus.Internal} < \text{@ApiStatus.Experimental} <$<br/>$\text{@Discouraged} < \text{@Deprecated}$
+### $\text{@NeverRemoval} < \text{unannotated} <$<br/>$\text{@ApiStatus.Experimental} < \text{@ApiStatus.Internal} <$<br/>$\text{@Discouraged} < \text{@Deprecated}$
 
 <br/>
 

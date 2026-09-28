@@ -24,3 +24,4 @@ Here's a table of contents:
 11. [Creating an item component](https://github.com/AvoidLib/Avoid/wiki/Creating-an-item-component)
 12. [Creating an effect](https://github.com/AvoidLib/Avoid/wiki/Creating-an-effect)
 13. [Language support & adding libraries](https://github.com/AvoidLib/Avoid/wiki/Language-support-and-adding-libraries)
+14. [Deprecation rules](https://github.com/AvoidLib/Avoid/wiki/Deprecation-rules)

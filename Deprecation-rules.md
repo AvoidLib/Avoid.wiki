@@ -37,3 +37,13 @@ Here are the rules:
 Unfortunately sometimes I don't keep the `@NeverRemoval` promise. This happens mostly because an element that was supposed to stay may accidentally be referring to Avoid's or net.minecraft internals.
 
 Unannotated elements are a middle-ground between `@Discouraged` and `@ApiStatus.Experimental`.
+
+Here's how I would order the elements usability:
+### $\text{@NeverRemoval} < \text{unannotated} < \text{@ApiStatus.Internal} < \text{@ApiStatus.Experimental} < \text{@Discouraged} < \text{@Deprecated}$
+
+<br/>
+
+Need access to an internal element?
+1. Check if there's a public way for this.
+2. [Make an issue.](https://github.com/AvoidLib/Avoid/issues) This will make the problem noticed.<br/>
+   You are encouraged to propose a solution.

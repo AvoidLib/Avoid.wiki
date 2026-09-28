@@ -13,7 +13,7 @@ Most likely Minecraft will receive a hundred more incompatible changes in the ne
 <hr/>
 
 But what about Avoid? Well, the answer is: **high chance it is**.<br/>
-Okay, well sorry for triggering the little fear of absolute breakage & anger. But it's not that bad at all - let me explain.
+The rules are quite good, but there are things to watch out for;
 
 1. Stable elements should use the annotation `@NeverRemoval`.<br/>
    Type presence doesn't always indicate all-member presence.

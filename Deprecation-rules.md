@@ -10,6 +10,8 @@ Good thought. And, well, the answer depends on the library you use.
 In most Minecraft mods, the answer is **no**.<br/>
 Most likely Minecraft will receive a hundred more incompatible changes in the next update, and the given library would adapt (what other way after all?).
 
+<hr/>
+
 But what about Avoid? Well, the answer is: **I'm not sure**.<br/>
 Okay, well sorry for disappointing you. But it's not as bad as you think - let me explain.
 

@@ -29,6 +29,9 @@ Here are the rules:
 4. Deprecated elements should use the annotation `@Deprecated`.<br/>
    This means they shouldn't be used anymore.
 
+5. Internal elements should use the annotation `@ApiStatus.Internal`.<br/>
+   This means there's a high chance they might stop being available or get completely refactored, at any time.
+
 Unfortunately however I don't always keep the promise. I do my best to not disappoint you, but sometimes that stupid `@NeverRemoval` element preventing further progress just has to be wiped out of existence.
 
 Unannotated elements are a middle-ground between `@Discouraged` and `@ApiStatus.Experimental`.

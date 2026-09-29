@@ -26,3 +26,5 @@ Here's a table of contents:
 13. [Language support & adding libraries](https://github.com/AvoidLib/Avoid/wiki/Language-support-and-adding-libraries)
 14. [Deprecation rules](https://github.com/AvoidLib/Avoid/wiki/Deprecation-rules)
 15. [Loading philosophy](https://github.com/AvoidLib/Avoid/wiki/Loading-philosophy)
+
+Updating to a newer Avoid release? Take a look at the sidebar *"Migrations"* section.

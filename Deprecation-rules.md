@@ -37,7 +37,7 @@ Here are the rules:
 Unfortunately sometimes I don't keep the `@NeverRemoval` promise. This happens mostly because an element that was supposed to stay may accidentally be referring to Avoid's or net.minecraft internals.
 
 Here's how I would order the elements usability:
-### $\text{@NeverRemoval} < \text{@ApiStatus.Experimental} <$<br/>$\text{unannotated} < \text{@ApiStatus.Internal} <$<br/>$\text{@Deprecated} < \text{@Discouraged}$
+### $\text{@NeverRemoval} > \text{@ApiStatus.Experimental} >$<br/>$\text{unannotated} > \text{@ApiStatus.Internal} >$<br/>$\text{@Deprecated} > \text{@Discouraged}$
 
 <br/>
 

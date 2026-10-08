@@ -69,8 +69,8 @@
      }
      ```
 
-     There are ways to change block models based on their properties.<br/>
-     However, I don't think Avoid supports them - wouldn't recommend trying for now.
+     There are ways to change block models based on their properties (TODO write about this here).<br/>
+     However, it is not possible to define custom properties within Avoid currently, as far as I know.
 
      <hr/>
 

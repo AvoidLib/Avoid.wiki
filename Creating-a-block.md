@@ -69,7 +69,7 @@
      }
      ```
 
-     There are ways to change block models based on their properties (TODO write about this here).<br/>
+     There are ways to change block models based on their properties.<br/>
      However, I think it is not possible to define or inherit properties within Avoid currently.
 
      <hr/>

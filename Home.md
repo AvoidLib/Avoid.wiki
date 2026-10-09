@@ -27,5 +27,6 @@ Here's a table of contents:
 14. [Deprecation rules](https://github.com/AvoidLib/Avoid/wiki/Deprecation-rules)
 15. [Loading philosophy](https://github.com/AvoidLib/Avoid/wiki/Loading-philosophy)
 16. [Adding mixins](https://github.com/AvoidLib/Avoid/wiki/Adding-mixins)
+17. [Creating a subloader](https://github.com/AvoidLib/Avoid/wiki/Creating-a-subloader)
 
 Updating to a newer Avoid release? Take a look at the sidebar *"Migrations"* section.

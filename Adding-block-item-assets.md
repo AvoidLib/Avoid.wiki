@@ -19,7 +19,7 @@
      {
        "model": {
          "type": "minecraft:model",
-         "model": "minecraft:block/{yourBlockID}"
+         "model": "{yourModID}:block/{yourBlockID}"
        }
      }
      ```

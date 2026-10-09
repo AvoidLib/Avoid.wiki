@@ -34,5 +34,6 @@
 <hr/>
 
 <span>&nbsp;&nbsp;&nbsp;&nbsp;🧳 <a href="https://github.com/AvoidLib/Avoid/wiki/%5Bv1.25-%E2%80%90--v1.26%5D-Migration-Guide">v1.25 -> v1.26</a></span><br/>
-<span>&nbsp;&nbsp;&nbsp;&nbsp;🧳 <a href="https://github.com/AvoidLib/Avoid/wiki/%5Bv1.26-%E2%80%90--v1.27%5D-Migration-Guide">v1.26 -> v1.27</a></span>
+<span>&nbsp;&nbsp;&nbsp;&nbsp;🧳 <a href="https://github.com/AvoidLib/Avoid/wiki/%5Bv1.26-%E2%80%90--v1.27%5D-Migration-Guide">v1.26 -> v1.27</a></span><br/>
+<span>&nbsp;&nbsp;&nbsp;&nbsp;🧳 <a href="https://github.com/AvoidLib/Avoid/wiki/%5Bv1.27-%E2%80%90--v1.28%5D-Migration-Guide">v1.27 -> v1.28</a></span>
 <br/><br/>

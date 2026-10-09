@@ -40,7 +40,7 @@
      {
        "model": {
          "type": "minecraft:model",
-         "model": "minecraft:item/{yourItemID}"
+         "model": "{yourModID}:item/{yourItemID}"
        }
      }
      ```

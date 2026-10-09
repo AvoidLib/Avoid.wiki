@@ -23,7 +23,7 @@ However, Sponge and Paper don't have all the fancy stuff implemented-that is, `P
 
    import pl.olafcio.avoid_loader.subloaders.ILoader;
 
-   public class MyLoader implements ILoader {
+   public class LoaderTest implements ILoader {
      @Override
      public void load() {
        // here should be the stuff that loads after all Avoid addons have been collected

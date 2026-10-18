@@ -28,5 +28,6 @@ Here's a table of contents:
 15. [Loading philosophy](https://github.com/AvoidLib/Avoid/wiki/Loading-philosophy)
 16. [Adding mixins](https://github.com/AvoidLib/Avoid/wiki/Adding-mixins)
 17. [Creating a subloader](https://github.com/AvoidLib/Avoid/wiki/Creating-a-subloader)
+18. [Creating a config](https://github.com/AvoidLib/Avoid/wiki/Creating-a-config)
 
 Updating to a newer Avoid release? Take a look at the sidebar *"Migrations"* section.

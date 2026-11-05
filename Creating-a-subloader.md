@@ -12,6 +12,8 @@ Not only that - since v1.28 brought pre-mod-loading, they are even kind of exten
 Subloaders by themselves work on all platforms Avoid supports: **Fabric, NeoForge, Sponge and Paper.**<br/>
 However, Sponge and Paper don't have all the fancy stuff implemented-that is, `PreModLoader#addToClassPath`, `PreModLoader#addTransformer` and mixins.
 
+**UPDATE:** ILoader is deprecated, you should make a service implementing IModLoader instead. I think the ILoader docs may tell you.
+
 <hr/>
 
 1. Create a java class;<br/>

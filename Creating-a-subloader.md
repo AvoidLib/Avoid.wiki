@@ -12,8 +12,6 @@ Not only that - since v1.28 brought pre-mod-loading, they are even kind of exten
 Subloaders by themselves work on all platforms Avoid supports: **Fabric, NeoForge, Sponge and Paper.**<br/>
 However, Sponge and Paper don't have all the fancy stuff implemented-that is, `PreModLoader#addToClassPath`, `PreModLoader#addTransformer` and mixins.
 
-**UPDATE:** ILoader is deprecated, you should make a service implementing IModLoader instead. I think the ILoader docs may tell you.
-
 <hr/>
 
 1. Create a java class;<br/>
@@ -37,6 +35,7 @@ However, Sponge and Paper don't have all the fancy stuff implemented-that is, `P
    ```
 
    Of course you need to replace the class name and package.<br/>
+   <b><u><i>This code is outdated. Please see https://github.com/AvoidLib/Avoid/wiki/%5Bv1.31-%E2%80%90--v2.0%5D-Migration-Guide for a way to update this onto the new stuff (just a few lines change).</i></u></b>
 
 3. Add your loader to your `avoid.mod.json` file;<br/>
    For example, like this:<br/><br>

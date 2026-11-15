@@ -11,4 +11,5 @@ If you need access to the parent modloader (e.g. with `AvoidWrappedLoader` [very
    For example, you should not assert mod types; a NeoForge mod should be deemed possible next to a Fabric mod.
 
 2. **~~Avoid addons should not be platform mods~~**<br/>
-   This rule has been removed.
+   This behaviour has been removed.<br/>
+   All Avoid addons can be Fabric/Forge/Neo/... mods as well.

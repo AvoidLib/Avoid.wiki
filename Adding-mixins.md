@@ -4,7 +4,7 @@
 
 **<u>§ Adding mixins with the Avoid Framework</u>**
 
-<b>WARNING: Mixins in Avoid do not run on Sponge and Paper!</b>
+<b>WARNING: Mixins in Avoid do not run on Sponge, Paper and Forge!</b>
 
 <hr/>
 

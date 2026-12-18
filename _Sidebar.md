@@ -26,7 +26,7 @@
 <span>&nbsp;&nbsp;&nbsp;&nbsp;🔀 <a href="https://github.com/AvoidLib/Avoid/wiki/Adding-mixins">17. Adding mixins</a></span><br/>
 <span>&nbsp;&nbsp;&nbsp;&nbsp;🌀 <a href="https://github.com/AvoidLib/Avoid/wiki/Creating-a-subloader">18. Creating a subloader</a></span><br/>
 <span>&nbsp;&nbsp;&nbsp;&nbsp;⚙️ <a href="https://github.com/AvoidLib/Avoid/wiki/Creating-a-config">19. Creating a config</a></span><br/>
-<span>&nbsp;&nbsp;&nbsp;&nbsp;⚱️ <a href="https://github.com/AvoidLib/Avoid/wiki/Jar-in-Jar">20. Jar-in-Jar</a></span>
+<span>&nbsp;&nbsp;&nbsp;&nbsp;⚱️ <a href="https://github.com/AvoidLib/Avoid/wiki/Jar‐in‐Jar">20. Jar-in-Jar</a></span>
 <br/><br/>
 
 ***

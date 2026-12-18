@@ -6,7 +6,7 @@
 
 <hr/>
 
-Currently, Avoid Jar-in-Jar unfortunately doesn't have too ~~any~~ "great" Gradle integration.<br/>
+Currently, Avoid Jar-in-Jar unfortunately doesn't have ~~any~~ too "great" Gradle integration.<br/>
 The `jars` section in avoid.mod.json/avoid.mod.yml should look like this:
 
 ```json

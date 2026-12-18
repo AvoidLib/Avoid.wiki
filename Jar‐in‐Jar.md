@@ -25,6 +25,8 @@ The `jars` section in avoid.mod.json/avoid.mod.yml should look like this:
 ]
 ```
 
+/ YML variant:
+
 ```yml
 jars:
   - "nested_mod.jar"

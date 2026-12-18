@@ -17,15 +17,15 @@
     @Override
     public void onLoad() {
         DebugHUD.addCategory(
-                Identification.of("loadingstate:keybinds"),
-                new DebugCategory(Components.literal("LoadingState!"))
+                Identification.of("yourmodid:keybinds"),
+                new DebugCategory(Components.literal("My Mod!"))  // shown in F3+F6
         );
 
         DebugHUD.addPanel(
-                Identification.of("loadingstate:cooler"),
+                Identification.of("yourmodid:cooler"),
                 new Panel(
-                        "Cooler", 0xff0000, Panel.Side.LEFT,
-                        Identification.of("loadingstate:keybinds"),
+                        "My Panel", 0xff0000, Panel.Side.LEFT,   // shown in F3 (MC >=26.4)
+                        Identification.of("yourmodid:keybinds"), // category ID
                         new MyElementGroup()
                 )
         );
@@ -34,13 +34,13 @@
     @InProfile("default")
     private static class MyElementGroup extends ElementGroup {
         public MyElementGroup() {
-            super(Identification.of("loadingstate:eleg_lol"));
+            super(Identification.of("loadingstate:eleg_lol"));  // shown in F3+F6, as entry
         }
 
         @Override
         public Element[] display() {
             return new Element[]{
-                    new Element("Hi bruh", Element.Align.LEFT)
+                    new Element("Hi bruh", Element.Align.LEFT)  // The F3 element itself
             };
         }
     }

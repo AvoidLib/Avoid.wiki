@@ -36,7 +36,7 @@
    }
    ```
 
-   Of course you need to replace the class name and package.<br/>
+   Of course you need to replace the class name and package.<br/><br/>
    You can access this config's instance by using `Configurations.get(YourConfig.class)` *(`pl.olafcio.avoid.net.config.Configurations`)*.
 
 3. Customize it as you wish;<br/><br/>

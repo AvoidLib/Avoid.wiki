@@ -89,7 +89,7 @@
 
      <hr/>
 
-   - as the `textures/block/{yourBlockID}.json` file, paste your block texture.
+   - as the `textures/block/{yourBlockID}.png` file, paste your block texture.
 
 5. Add item assets;<br/>
    If you want your block to have an item auto-generated, you're almost there.<br/>

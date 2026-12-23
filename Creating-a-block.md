@@ -83,6 +83,7 @@
        }
      }
      ```
+     <b>NOTE:</b> If this doesn't work, try `"all"` instead of `"texture"`. I think this is a minecraft version specific thing.
 
      There are ways to customize this, e.g. to make a button.<br/>
      Take a look at Minecraft's assets (inside the Minecraft JAR) - they can be a good reference.
